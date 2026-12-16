@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+div {
+    margin: 10px 30px;
+}
+
+h1 {
+    color: white;
+    background-color: black;
+    padding: 10px 20px;
+}
+
+.ingredients,
+.steps {
+    padding: 10px 40px;
+    border: solid 1px black;
+}
+
+.menu li,
+.home {
+    display: inline-block;
+    padding: 8px 20px;
+}
+
+.menu,
+.home {
+    background-color: lightgray;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+.home {
+    display: block;
+}
