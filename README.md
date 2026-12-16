@@ -19,7 +19,9 @@ Html Boilerplate
 # Authors
 PtitCriss
 
-# Version
+# Version History
 0.1
-Contain no CSS
-Contain 3 Recipes
+Plain html
+3 Recipes
+0.2
+Add CSS styling
